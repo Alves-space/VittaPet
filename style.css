@@ -1,0 +1,428 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F1E8;
+    color: #343D35;
+}
+
+/* ===== CABEÇALHO ===== */
+
+header {
+    background-color: #829B83;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo h1 {
+    color: #FFFFFF;
+}
+
+.logo span {
+    color: #DDE5D5;
+    font-size: 14px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #DDE5D5;
+    border-bottom: 2px solid #DDE5D5;
+}
+
+#menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #FFFFFF;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+/* ===== INÍCIO ===== */
+
+#inicio {
+    background-color: #DDE5D5;
+    padding: 80px 30px;
+}
+
+.inicio-conteudo {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px 0;
+}
+
+#inicio h2 {
+    color: #343D35;
+    font-size: 36px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+#inicio p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: #829B83;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#inicio a:hover {
+    background-color: #343D35;
+    transform: translateY(-3px);
+}
+
+/* ===== SOBRE NÓS ===== */
+
+#sobre {
+    background-color: #F5F1E8;
+    padding: 70px 30px;
+}
+
+.sobre-conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#sobre h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#sobre p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* ===== SERVIÇOS ===== */
+
+#servicos {
+    background-color: #FFFFFF;
+    padding: 70px 30px;
+}
+
+.secao-introducao {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.destaque {
+    color: #829B83;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.secao-introducao h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.secao-introducao p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.servicos-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.servico-card {
+    background-color: #F5F1E8;
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    border: 1px solid #DDE5D5;
+    box-shadow: 0 4px 12px rgba(52, 61, 53, 0.08);
+}
+
+.servico-card h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.servico-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #59645A;
+}
+
+.servico-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(52, 61, 53, 0.15);
+}
+
+/* ===== EQUIPE ===== */
+
+#equipe {
+    background-color: #DDE5D5;
+    padding: 70px 30px;
+}
+
+.equipe-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.equipe-card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 100%;
+    max-width: 280px;
+    box-shadow: 0 4px 15px rgba(52, 61, 53, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.equipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(52, 61, 53, 0.15);
+}
+
+.equipe-imagem {
+    height: 260px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(52, 61, 53, 0.12);
+}
+
+.equipe-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.equipe-card:hover .equipe-imagem img {
+    transform: scale(1.05);
+}
+
+.equipe-card h3 {
+    margin: 15px 0 5px;
+}
+
+.equipe-card p {
+    font-size: 15px;
+    color: #829B83;
+}
+
+/* ===== CONTATO ===== */
+
+#contato {
+    background-color: #F5F1E8;
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.contato-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 900px;
+    margin: 40px auto;
+    gap: 20px;
+    text-align: center;
+}
+
+.contato-info h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #829B83;
+}
+
+.contato-info p {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+#contato > a {
+    display: inline-block;
+    background-color: #829B83;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#contato > a:hover {
+    background-color: #343D35;
+    transform: translateY(-3px);
+}
+
+/* ===== RODAPÉ ===== */
+
+footer {
+    background-color: #829B83;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h2 {
+    margin-bottom: 5px;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+/* ===== RESPONSIVO ===== */
+
+@media (max-width: 768px) {
+
+    /* CABEÇALHO */
+
+    header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        text-align: left;
+        gap: 15px;
+    }
+
+    #menu-toggle {
+        display: block;
+        border-radius: 8px;
+        transition: background-color 0.3s ease;
+    }
+
+    #menu-toggle:hover {
+        background-color: #6F896F;
+    }
+
+    header nav {
+        display: none;
+        width: 100%;
+    }
+
+    header nav.ativo {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 15px 0;
+    }
+
+    /* INÍCIO */
+
+    #inicio {
+        padding: 60px 20px;
+    }
+
+    #inicio h2 {
+        font-size: 28px;
+    }
+
+    /* SOBRE */
+
+    #sobre {
+        padding: 55px 20px;
+    }
+
+    #sobre h2 {
+        font-size: 25px;
+    }
+
+    /* SERVIÇOS */
+
+    #servicos {
+        padding: 55px 20px;
+    }
+
+    .servicos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .secao-introducao h2 {
+        font-size: 26px;
+    }
+
+    /* EQUIPE */
+
+    #equipe {
+        padding: 55px 20px;
+    }
+
+    .equipe-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .equipe-card {
+        max-width: 320px;
+    }
+
+    /* CONTATO */
+
+    #contato {
+        padding: 55px 20px;
+    }
+
+    .contato-info {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
